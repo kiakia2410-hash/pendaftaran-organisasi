@@ -1,0 +1,363 @@
+
+
+/* PENGATURAN DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #FAF7F0;
+    color: #514438;
+    line-height: 1.7;
+}
+
+/* HEADER */
+header {
+    background: #E9DFCC;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(80, 60, 40, 0.08);
+}
+
+.logo {
+    color: #795C43;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #66513F;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #A47C59;
+}
+
+/* HERO */
+.hero {
+    min-height: 450px;
+    padding: 90px 8%;
+    background: linear-gradient(120deg, #F1E8D8, #E7D8C3);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: #A0805E;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    color: #795C43;
+    font-size: 45px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    color: #66513F;
+    margin-bottom: 25px;
+}
+
+.hero-decoration {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    background: #E3D2B9;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #987653;
+}
+
+.hero-decoration span {
+    font-size: 100px;
+    line-height: 1.2;
+}
+
+.hero-decoration p {
+    font-weight: bold;
+    margin: 0;
+}
+
+/* TOMBOL */
+.btn {
+    display: inline-block;
+    background: #987653;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #795C43;
+    transform: translateY(-2px);
+}
+
+/* SECTION */
+.section {
+    padding: 70px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    color: #795C43;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.section-heading > p:last-child {
+    color: #765F4D;
+}
+
+/* PROFIL */
+.about {
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+    color: #66513F;
+}
+
+/* KARTU */
+.goals {
+    background: #F0E7D9;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: #FFFFFF;
+    padding: 28px 22px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(100, 75, 45, 0.10);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(100, 75, 45, 0.15);
+}
+
+.card-icon {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    background: #F0E7D9;
+    color: #987653;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.card h3 {
+    color: #987653;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #765F4D;
+    font-size: 14px;
+}
+
+/* FORMULIR */
+.form-section {
+    background: #F0E7D9;
+}
+
+.form-box {
+    max-width: 650px;
+    background: #FFFFFF;
+    margin: auto;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 4px 18px rgba(100, 75, 45, 0.12);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #66513F;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #D9C7AE;
+    border-radius: 7px;
+    outline: none;
+    font-size: 14px;
+    background: #FFFEFB;
+    color: #514438;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #A88B6D;
+    box-shadow: 0 0 5px #D9C7AE;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.submit-btn {
+    width: 100%;
+    font-size: 15px;
+}
+
+/* NOTIFIKASI */
+#notification {
+    display: none;
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    background: #E5EFDF;
+    color: #45613E;
+    font-weight: bold;
+}
+
+#notification.error {
+    background: #F8E2DE;
+    color: #963F36;
+}
+
+/* FOOTER */
+footer {
+    background: #66513F;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer h3 {
+    margin-bottom: 8px;
+}
+
+.copyright {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #E9DFCC;
+}
+
+/* RESPONSIVE TABLET DAN HP */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px 5%;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 7%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero-decoration {
+        width: 180px;
+        height: 180px;
+    }
+
+    .hero-decoration span {
+        font-size: 70px;
+    }
+
+    .card-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 50px 7%;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .form-box {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 400px) {
+    .logo {
+        font-size: 18px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+}
